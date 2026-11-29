@@ -1282,3 +1282,18 @@ To avoid decimal calculations, compare using cross multiplication:
 
 ### Language
 🐍 Python
+
+DAY-49:
+
+Problem: Race Participation 🏁
+
+Solved a CodeChef problem using Python.
+Approach:
+- Read Chef's two races and the rival's two races.
+- Check each race Chef participates in.
+- If the rival is not participating in that race, increment the count.
+- Print the total number of races Chef can win.
+Time Complexity: O(1) per test case
+Language: Python 🐍
+
+#CodeChef #Python #ProblemSolving #Coding #DSA
