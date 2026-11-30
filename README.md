@@ -1297,3 +1297,24 @@ Time Complexity: O(1) per test case
 Language: Python 🐍
 
 #CodeChef #Python #ProblemSolving #Coding #DSA
+
+DAY-49:
+
+**Problem: Calculate Minimum Number of Plates – Python**
+
+**Approach:**
+- Read the number of test cases.
+- Calculate extra sticks using `r // 30`.
+- Add extra sticks to the original number of sticks.
+- Divide the total sticks by the capacity of each plate.
+- Use `math.ceil()` to get the minimum number of plates required.
+
+**Concepts Used:**
+- Python loops
+- Integer division (`//`)
+- Mathematical operations
+- `math.ceil()`
+
+**Language:** Python 3
+
+#Python #CodeChef #ProblemSolving #CodingPractice
