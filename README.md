@@ -1318,3 +1318,30 @@ DAY-49:
 **Language:** Python 3
 
 #Python #CodeChef #ProblemSolving #CodingPractice
+
+
+DAY-50:
+
+🚀 **CodeChef Problem Solved | Python**
+
+Today I solved a simple mathematical problem using **integer division** in Python.
+
+💡 **Theory:**
+
+The expression `n // 5` gives the number of complete groups of 5 that can be formed from `n`.
+
+Then, we subtract this value from `n`:
+
+**Result = n − (n // 5)**
+
+For example, if `n = 20`:
+
+`20 // 5 = 4`
+
+`20 − 4 = 16`
+
+This problem helped me practice **integer division and basic mathematical logic** in Python.
+
+💻 **Learning one problem at a time and improving my problem-solving skills!**
+
+#Python #CodeChef #ProblemSolving #DSA #Coding #Programming #Learning
