@@ -1345,3 +1345,27 @@ This problem helped me practice **integer division and basic mathematical logic*
 💻 **Learning one problem at a time and improving my problem-solving skills!**
 
 #Python #CodeChef #ProblemSolving #DSA #Coding #Programming #Learning
+
+
+DAY-51:
+
+🐍 **Python Coding Practice – Small Factorial**
+
+Today I solved the **Small Factorial** problem using Python.
+
+💡 **Approach:**
+- Take the number of test cases `t`.
+- For each number `n`, initialize `f = 1`.
+- Use a loop from `1` to `n`.
+- Multiply each value with `f` to calculate the factorial.
+- Print the result.
+
+📌 **Example:**
+`4! = 4 × 3 × 2 × 1 = 24`
+
+`5! = 5 × 4 × 3 × 2 × 1 = 120`
+
+⏱️ **Time Complexity:** O(n) per test case  
+💾 **Space Complexity:** O(1)
+
+#Python #Coding #Programming #ProblemSolving #CodeChef #CodingPractice #100DaysOfCode
