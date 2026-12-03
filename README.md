@@ -1369,3 +1369,28 @@ Today I solved the **Small Factorial** problem using Python.
 💾 **Space Complexity:** O(1)
 
 #Python #Coding #Programming #ProblemSolving #CodeChef #CodingPractice #100DaysOfCode
+
+
+DAY-52:
+
+## Theory
+
+The first day is Monday, so the first Tuesday occurs on **Day 2**.
+
+After that, Tuesday repeats every **7 days**:
+
+`2, 9, 16, 23, ...`
+
+Therefore, we need to count how many numbers in this sequence are less than or equal to `N`.
+
+The formula is:
+
+`(N + 5) // 7`
+
+Here, `5` is obtained from:
+
+`7 - 2 = 5`
+
+where `7` represents the number of days in a week and `2` represents the first Tuesday.
+
+**Concepts:** Pattern recognition, integer division, mathematical logic, and basic problem solving.
