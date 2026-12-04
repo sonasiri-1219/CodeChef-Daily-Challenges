@@ -1394,3 +1394,23 @@ Here, `5` is obtained from:
 where `7` represents the number of days in a week and `2` represents the first Tuesday.
 
 **Concepts:** Pattern recognition, integer division, mathematical logic, and basic problem solving.
+
+
+DAY-53:
+
+🏏 **Day – Python Coding Practice**
+
+Today, I solved a cricket-based problem using Python.
+
+**Concepts Learned:**
+- Taking multiple inputs using `map()` and `split()`
+- Calculating remaining overs and balls
+- Applying arithmetic operations
+- Using `if-else` conditions to make decisions
+
+**Approach:**
+Calculated the remaining balls and the maximum possible runs. Then compared the required runs with the achievable runs to determine the result.
+
+💡 This problem helped me improve my logical thinking and conditional programming skills.
+
+#Python #CodingPractice #ProblemSolving #100DaysOfCode #CodeChef #PythonProgramming #LearningEveryday
