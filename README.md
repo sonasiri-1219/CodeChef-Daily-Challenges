@@ -1414,3 +1414,29 @@ Calculated the remaining balls and the maximum possible runs. Then compared the 
 💡 This problem helped me improve my logical thinking and conditional programming skills.
 
 #Python #CodingPractice #ProblemSolving #100DaysOfCode #CodeChef #PythonProgramming #LearningEveryday
+
+
+
+DAY-54:
+
+
+### Problem: Compare Two Numbers
+
+**Python Solution**
+
+This program compares two integers and prints the appropriate comparison operator.
+
+**Logic:**
+- If `a < b`, print `<`.
+- If `a > b`, print `>`.
+- If both numbers are equal, print `=`.
+
+**Concepts Used:**
+- Conditional Statements (`if`, `elif`, `else`)
+- Comparison Operators
+- Loops
+- User Input and Output
+
+**Learning:** Practiced conditional logic and comparison operators in Python through problem-solving on CodeChef.
+
+#Python #CodeChef #CodingPractice #ProblemSolving #100DaysOfCode
