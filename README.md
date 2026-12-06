@@ -1440,3 +1440,29 @@ This program compares two integers and prints the appropriate comparison operato
 **Learning:** Practiced conditional logic and comparison operators in Python through problem-solving on CodeChef.
 
 #Python #CodeChef #CodingPractice #ProblemSolving #100DaysOfCode
+
+
+DAY-55:
+
+## CodeChef – Mutated Minions 🧬
+
+**Problem:** Mutated Minions
+
+**Approach:**
+- Read the number of test cases.
+- Take `N` (number of minions) and `K` (value added during mutation).
+- Iterate through each minion's initial characteristic value.
+- Add `K` to the value and check whether the result is divisible by 7 using the modulo operator (`%`).
+- Increment the counter whenever the condition is satisfied.
+- Print the total number of mutated minions.
+
+**Python Concepts Used:**
+- Loops
+- Lists
+- Conditional statements
+- Modulo operator (`%`)
+
+**Time Complexity:** O(N) per test case  
+**Space Complexity:** O(N)
+
+#Python #CodeChef #ProblemSolving #CodingPractice
