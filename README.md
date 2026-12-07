@@ -1466,3 +1466,21 @@ DAY-55:
 **Space Complexity:** O(N)
 
 #Python #CodeChef #ProblemSolving #CodingPractice
+
+DAY-56:
+
+### 🚀 CodeChef – Reach Fast
+
+**Problem:** Reach Fast
+
+**Approach:**
+- Calculate the absolute difference between Chef's and Chefina's coordinates using `abs(a-b)`.
+- Since Chef can move at most `K` units in one step, calculate the minimum number of steps using ceiling division.
+- Use the formula `(d + k - 1) // k` to get the result.
+
+**Key Concepts:** Python, Absolute Difference, Integer Division, Mathematics.
+
+**Time Complexity:** O(1) per test case  
+**Space Complexity:** O(1)
+
+#CodeChef #Python #CodingPractice #ProblemSolving #100DaysOfCode
