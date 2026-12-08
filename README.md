@@ -1484,3 +1484,26 @@ DAY-56:
 **Space Complexity:** O(1)
 
 #CodeChef #Python #CodingPractice #ProblemSolving #100DaysOfCode
+
+
+
+DAY-57:
+
+### Day – CodeChef Problem: Single-use Attack 🐍
+
+**Problem:** Find the minimum number of attacks required to defeat a boss using normal and special attacks.
+
+**Approach:**
+- Use the special attack first because it deals more damage.
+- Calculate the remaining health using `H - Y`.
+- Find the number of normal attacks using ceiling division.
+- Add 1 for the special attack.
+
+**Python Concept:** Integer Division (`//`), Arithmetic Operations, Greedy Approach.
+
+**Time Complexity:** O(T)  
+**Space Complexity:** O(1)
+
+Continuing my problem-solving journey with CodeChef! 🚀
+
+#Python #CodeChef #ProblemSolving #100DaysOfCode
