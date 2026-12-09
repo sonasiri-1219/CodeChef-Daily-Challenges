@@ -1507,3 +1507,32 @@ DAY-57:
 Continuing my problem-solving journey with CodeChef! 🚀
 
 #Python #CodeChef #ProblemSolving #100DaysOfCode
+
+
+
+DAY-58:
+
+## Get Lowest Free – CodeChef
+
+**Problem:** Get Lowest Free
+
+**Approach:**
+- Read the number of test cases.
+- For each test case, take the prices of three items: `A`, `B`, and `C`.
+- Calculate the total price of all three items.
+- Find the minimum price using Python's `min()` function.
+- Subtract the minimum price because the cheapest item is free.
+- Print the final amount.
+
+**Python Concept Used:**
+- `min()` function
+- Arithmetic operations
+- Loops
+- Conditional-free problem solving
+
+**Time Complexity:** O(1) per test case  
+**Space Complexity:** O(1)
+
+Another CodeChef problem solved! 🚀
+
+#Python #CodeChef #ProblemSolving #CodingPractice
