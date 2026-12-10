@@ -1536,3 +1536,47 @@ DAY-58:
 Another CodeChef problem solved! 🚀
 
 #Python #CodeChef #ProblemSolving #CodingPractice
+
+
+DAY-59:
+
+# CodeChef – Minimum Number of Flips
+
+### Problem
+Given an array containing only `1` and `-1`, find the minimum number of operations required to make the sum of the array equal to zero.
+
+In one operation, we can flip the sign of any element.
+
+### Approach
+1. Read the number of test cases.
+2. Check whether the array length `N` is odd or even.
+3. If `N` is odd, print `-1` because a zero sum is impossible.
+4. Otherwise, count the number of `1`s.
+5. Calculate the minimum flips using:
+
+   `abs(N - 2 * count) // 2`
+
+### Python Solution
+```python
+t = int(input())
+
+for i in range(t):
+    n = int(input())
+    a = list(map(int, input().split()))
+
+    if n % 2 != 0:
+        print(-1)
+    else:
+        count = a.count(1)
+        res = abs(n - 2 * count) // 2
+        print(res)
+```
+
+### Complexity Analysis
+- Time Complexity: O(N) per test case.
+- Space Complexity: O(N) for storing the array.
+
+### Key Learning
+Practiced array counting, conditional statements, mathematical formulas, and Python list methods.
+
+#Python #CodeChef #ProblemSolving #100DaysOfCode
