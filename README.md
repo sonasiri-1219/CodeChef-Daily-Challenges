@@ -1580,3 +1580,28 @@ for i in range(t):
 Practiced array counting, conditional statements, mathematical formulas, and Python list methods.
 
 #Python #CodeChef #ProblemSolving #100DaysOfCode
+
+DAY-60:
+
+## Python Coding Challenge – Division and Calculation
+
+Solved another Python problem on CodeChef! 🚀
+
+### Approach:
+- Read the number of test cases.
+- Take three integers: `a`, `b`, and `c`.
+- Use a `while` loop to repeatedly divide `a` by 2 until it becomes zero.
+- Count the number of divisions.
+- Calculate the final result using the given formula:
+  `k = f * b + (f - 1) * c`
+- Print the result for each test case.
+
+### Concepts Used:
+- Python loops (`while`)
+- Integer division (`//`)
+- Arithmetic operations
+- Problem-solving and logical thinking
+
+Continuing to improve my Python programming skills through daily coding practice!
+
+#Python #CodeChef #CodingPractice #ProblemSolving
