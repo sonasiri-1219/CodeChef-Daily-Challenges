@@ -1605,3 +1605,28 @@ Solved another Python problem on CodeChef! 🚀
 Continuing to improve my Python programming skills through daily coding practice!
 
 #Python #CodeChef #CodingPractice #ProblemSolving
+
+
+DAY-61:
+
+## 🏆 CodeChef Problem – Alice vs Bob
+
+**Language:** Python 🐍
+
+### 💡 Approach:
+- Read the six scores for Alice and Bob.
+- Separate the scores into two lists.
+- Sort both lists in ascending order.
+- Calculate the sum of the two highest scores for each player.
+- Compare the sums to determine the winner.
+
+### 💻 Concepts Used:
+- Python Lists
+- List Slicing
+- Sorting
+- Conditional Statements
+
+### 🎯 Outcome:
+Successfully solved the problem using Python by comparing the top two scores of both players.
+
+#CodeChef #Python #ProblemSolving #100DaysOfCode #CodingPractice
