@@ -1630,3 +1630,29 @@ DAY-61:
 Successfully solved the problem using Python by comparing the top two scores of both players.
 
 #CodeChef #Python #ProblemSolving #100DaysOfCode #CodingPractice
+
+
+DAY-62:
+
+## 🏆 CodeChef Problem: The Lead Game
+
+**Language:** Python 🐍
+
+### 💡 Approach
+- Read the number of rounds.
+- Maintain the cumulative scores of Player 1 and Player 2.
+- After each round, calculate the score difference.
+- Track the maximum lead achieved by each player.
+- At the end, print the winner and their maximum lead.
+
+### 🧠 Concepts Used
+- For Loop
+- Conditional Statements
+- Cumulative Sum
+- `max()` Function
+- Score Comparison
+
+### 💻 Key Learning
+Practiced tracking cumulative scores and finding the maximum lead to determine the winner.
+
+#CodeChef #Python #100DaysOfCode #ProblemSolving #CodingPractice
