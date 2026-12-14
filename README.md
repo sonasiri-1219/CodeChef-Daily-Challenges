@@ -1656,3 +1656,30 @@ DAY-62:
 Practiced tracking cumulative scores and finding the maximum lead to determine the winner.
 
 #CodeChef #Python #100DaysOfCode #ProblemSolving #CodingPractice
+
+DAY-63:
+
+### CodeChef Problem: Degree of Polynomial
+
+**Problem:** Find the degree of a polynomial.
+
+**Approach:**
+- Read the number of test cases.
+- For each test case, read the number of terms and their coefficients.
+- Traverse the coefficient list from right to left.
+- Find the first non-zero coefficient.
+- Print its index, which represents the highest power of the variable `x`.
+
+**Python Concepts Used:**
+- Lists
+- Loops
+- Conditional statements
+- Reverse traversal
+- `break` statement
+
+**Time Complexity:** O(N) per test case  
+**Space Complexity:** O(N)
+
+**Key Learning:** Learned how to use reverse traversal to find the highest power with a non-zero coefficient efficiently.
+
+#CodeChef #Python #100DaysOfCode #ProblemSolving #CodingPractice
