@@ -1683,3 +1683,35 @@ DAY-63:
 **Key Learning:** Learned how to use reverse traversal to find the highest power with a non-zero coefficient efficiently.
 
 #CodeChef #Python #100DaysOfCode #ProblemSolving #CodingPractice
+
+
+DAY-64:
+
+# CodeChef – START38 and LTIME108
+
+**Problem:** START38 and LTIME108
+
+**Description:**
+
+Solved a CodeChef problem that involves counting the occurrences of two specific contest codes in a given list.
+
+**Approach:**
+- Read the number of test cases.
+- For each test case, take the input array.
+- Count the occurrences of `START38` and `LTIME108` separately.
+- Print both counts.
+
+**Python Concepts Used:**
+- Loops (`for`)
+- Conditional statements (`if-elif`)
+- Lists
+- Counting occurrences
+- Input/Output operations
+
+**Time Complexity:** O(N) per test case.
+
+**Space Complexity:** O(N) for storing the input array.
+
+Continuously practicing Python programming and improving problem-solving skills through CodeChef!
+
+#CodeChef #Python #ProblemSolving #100DaysOfCode
