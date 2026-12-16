@@ -1715,3 +1715,27 @@ Solved a CodeChef problem that involves counting the occurrences of two specific
 Continuously practicing Python programming and improving problem-solving skills through CodeChef!
 
 #CodeChef #Python #ProblemSolving #100DaysOfCode
+
+
+DAY-65:
+Title: Prime Number Check – Python | CodeChef
+
+Description:
+
+Solved a Prime Number problem using Python as part of my CodeChef problem-solving practice! 🐍
+
+Approach:
+- Read the number of test cases.
+- Iterate from 1 to N and count the factors.
+- If the number has exactly 2 factors, it is a prime number.
+- Otherwise, it is not a prime number.
+Concepts Used:
+- Python loops (for)
+- Conditional statements (if-else)
+- Modulus operator (%)
+- Prime number logic
+Time Complexity: O(N) per test case.
+
+Space Complexity: O(1).
+
+#Python #CodeChef #PrimeNumber #ProblemSolving #100DaysOfCodes
