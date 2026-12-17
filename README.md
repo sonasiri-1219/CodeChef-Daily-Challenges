@@ -1739,3 +1739,27 @@ Time Complexity: O(N) per test case.
 Space Complexity: O(1).
 
 #Python #CodeChef #PrimeNumber #ProblemSolving #100DaysOfCodes
+
+
+DAY-66:
+
+## CodeChef Problem – Minimum Months (Python)
+
+**Approach:**
+- Compare `x` and `y`.
+- If `x >= y`, print `0`.
+- Otherwise, calculate the required months using integer division.
+- If `y` is exactly divisible by `x`, subtract 1.
+
+**Concepts Used:**
+- Python
+- Conditional Statements
+- Integer Division
+- Modulus Operator
+- Loops
+
+**Language:** Python 3
+
+Continuing my CodeChef problem-solving journey and improving my logical thinking and coding skills every day!
+
+#CodeChef #Python #ProblemSolving #CodingPractice
