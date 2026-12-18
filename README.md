@@ -1758,6 +1758,37 @@ DAY-66:
 - Modulus Operator
 - Loops
 
+DAY-67:
+
+## Python Coding Practice – Multiply by 10
+
+**Problem:** Given an integer `x`, calculate and print its value multiplied by 10 for each test case.
+
+**Python Concepts Used:**
+- While Loop
+- User Input
+- Arithmetic Operations
+
+**Code:**
+```python
+t = int(input())
+
+while t > 0:
+    x = int(input())
+    t -= 1
+    d = x * 10
+    print(d)
+```
+
+**Logic:**
+1. Read the number of test cases.
+2. Get the integer `x` for each test case.
+3. Multiply `x` by 10.
+4. Print the result.
+
+Continuing my Python problem-solving journey with CodeChef! 🚀
+
+#Python #CodeChef #CodingPractice
 **Language:** Python 3
 
 Continuing my CodeChef problem-solving journey and improving my logical thinking and coding skills every day!
