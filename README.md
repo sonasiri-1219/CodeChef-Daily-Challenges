@@ -1794,3 +1794,36 @@ Continuing my Python problem-solving journey with CodeChef! 🚀
 Continuing my CodeChef problem-solving journey and improving my logical thinking and coding skills every day!
 
 #CodeChef #Python #ProblemSolving #CodingPractice
+
+
+DAY-68:
+
+## CodeChef – Find the Second Largest Element
+
+### Problem Approach
+Solved a Python problem to find the second-largest element in a list.
+
+### Python Concepts Used
+- List
+- `map()` function
+- `sort()` method
+- Negative indexing
+
+### Code
+```python
+for T in range(int(input())):
+    a = list(map(int, input().split()))
+    a.sort()
+    print(a[-2])
+```
+
+### Explanation
+1. Read the number of test cases.
+2. Take the list of integers as input.
+3. Sort the list in ascending order.
+4. Print `a[-2]`, which gives the second-last element (second-largest).
+
+### Learning Outcome
+Practiced list sorting and negative indexing in Python while improving problem-solving skills.
+
+#Python #CodeChef #ProblemSolving #CodingPractice
