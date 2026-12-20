@@ -1827,3 +1827,25 @@ for T in range(int(input())):
 Practiced list sorting and negative indexing in Python while improving problem-solving skills.
 
 #Python #CodeChef #ProblemSolving #CodingPractice
+
+DAY-69:
+### 🐍 CodeChef Problem Solving – Python
+
+**Today's Coding Challenge! 🚀**
+
+Solved another CodeChef problem using Python.
+
+**Logic:**
+- Calculate the total amount using `x * 5 + y * 10`.
+- Divide the total amount by `z` using integer division (`//`).
+- Print the final result for each test case.
+
+**Python Concepts Used:**
+- Loops (`while`)
+- Multiple variable input
+- Arithmetic operations
+- Integer division
+
+💻 Practicing consistently to improve my problem-solving and Python programming skills.
+
+#Python #CodeChef #ProblemSolving #100DaysOfCode #CodingJourney
