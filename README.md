@@ -1849,3 +1849,28 @@ Solved another CodeChef problem using Python.
 💻 Practicing consistently to improve my problem-solving and Python programming skills.
 
 #Python #CodeChef #ProblemSolving #100DaysOfCode #CodingJourney
+
+
+DAY-70:
+
+### 🐍 CodeChef – Modulo Operation
+
+**Problem:** Find the Remainder
+
+**Python Solution:**
+```python
+t = int(input())
+for i in range(t):
+    a, b = map(int, input().split())
+    res = a % b
+    print(res)
+```
+
+**Concepts Used:**
+- Python Loops
+- Modulo (`%`) Operator
+- Input/Output Operations
+
+**Learning:** Practiced using the modulo operator to find the remainder after division.
+
+#Python #CodeChef #CodingPractice #ProblemSolving #100DaysOfCode
