@@ -1874,3 +1874,24 @@ for i in range(t):
 **Learning:** Practiced using the modulo operator to find the remainder after division.
 
 #Python #CodeChef #CodingPractice #ProblemSolving #100DaysOfCode
+
+
+DAY-71:
+
+**Day  – CodeChef Problem Solving | Python 🐍**
+
+Solved a CodeChef problem based on conditional statements and arithmetic calculations.
+
+**Approach:**
+- If chocolates sold (Y) are less than or equal to the daily goal (X), earnings = Y.
+- If Y exceeds X, earnings = X + 2 × (Y - X).
+
+**Concepts Used:**
+- If-else conditions
+- Arithmetic operations
+- Loops
+- Basic problem-solving
+
+Continuing my journey of improving Python programming and logical thinking through daily coding practice! 🚀
+
+#Python #CodeChef #ProblemSolving #CodingJourney
