@@ -1895,3 +1895,18 @@ Solved a CodeChef problem based on conditional statements and arithmetic calcula
 Continuing my journey of improving Python programming and logical thinking through daily coding practice! 🚀
 
 #Python #CodeChef #ProblemSolving #CodingJourney
+
+
+DAY-72:
+
+### Check Whether Three Numbers Are Distinct
+
+**Problem:** Given three numbers A, B, and C, check whether all three are different.
+
+**Logic:**
+- If any two numbers are equal, print `NO`.
+- If all three are different, print `YES`.
+
+**Concepts:** Python If-Else, Comparison Operators, Logical OR.
+
+#Python #CodeChef #ProblemSolving
