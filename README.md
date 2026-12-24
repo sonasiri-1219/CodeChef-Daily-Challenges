@@ -1910,3 +1910,21 @@ DAY-72:
 **Concepts:** Python If-Else, Comparison Operators, Logical OR.
 
 #Python #CodeChef #ProblemSolving
+
+
+DAY-73:
+
+Title: Sum of Digits – Python | CodeChef
+
+Description:
+
+Solved a beginner-friendly Python problem on CodeChef! 🐍
+
+This solution calculates the sum of all digits in a given number using a loop and string conversion.
+
+Concepts Used:
+- Python loops
+- String conversion
+- Type casting
+- Basic arithmetic
+#Python #CodeChef #CodingPractice #ProblemSolving
