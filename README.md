@@ -1928,3 +1928,22 @@ Concepts Used:
 - Type casting
 - Basic arithmetic
 #Python #CodeChef #CodingPractice #ProblemSolving
+
+
+DAY-74:
+
+### CodeChef – Favourite Numbers 🐍
+
+Solved the **Favourite Numbers** problem using Python.
+
+**Concepts Used:**
+- Conditional Statements (`if-elif-else`)
+- Modulo Operator (`%`)
+- Logical Operators (`and`)
+
+**Logic:**
+- Alice: Even number and multiple of 7.
+- Bob: Odd number and multiple of 9.
+- Charlie: Neither condition is satisfied.
+
+#Python #CodeChef #ProblemSolving #CodingPractice
