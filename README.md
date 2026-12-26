@@ -1947,3 +1947,27 @@ Solved the **Favourite Numbers** problem using Python.
 - Charlie: Neither condition is satisfied.
 
 #Python #CodeChef #ProblemSolving #CodingPractice
+
+
+DAY-75:
+
+♟️ **Day of Python Coding Practice | CodeChef – World Chess Championship**
+
+Today, I solved the **World Chess Championship** problem on CodeChef using Python.
+
+The challenge was to calculate the scores of Carlsen and Chef based on the results of 14 chess games and determine the prize money Carlsen receives.
+
+💡 **What I learned:**
+- Iterating through strings using loops.
+- Using conditional statements to identify game results.
+- Calculating scores based on different outcomes (Win, Loss, and Draw).
+- Comparing scores to determine the winner.
+- Applying logical thinking to solve programming problems.
+
+🛠️ **Technologies Used:** Python
+
+Every coding challenge helps me strengthen my programming fundamentals, improve logical thinking, and become a better problem solver.
+
+Continuing my coding journey, one problem at a time! 🚀
+
+#CodeChef #PythonProgramming #CodingJourney #ProblemSolving #Programming #100DaysOfCode #ContinuousLearning #Python
