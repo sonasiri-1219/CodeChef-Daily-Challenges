@@ -1971,3 +1971,29 @@ Every coding challenge helps me strengthen my programming fundamentals, improve 
 Continuing my coding journey, one problem at a time! 🚀
 
 #CodeChef #PythonProgramming #CodingJourney #ProblemSolving #Programming #100DaysOfCode #ContinuousLearning #Python
+
+
+DAY-76:
+
+## 🐍 CodeChef – DDMM or MMDD | Python
+
+**Problem:** DDMM or MMDD
+
+**Concepts Used:**
+- String Splitting
+- Type Conversion
+- Conditional Statements (`if-elif-else`)
+
+**Approach:**
+The solution checks whether the first or second number in the given date is greater than 12.
+
+- If the first number is greater than 12 → `DD/MM/YYYY`
+- If the second number is greater than 12 → `MM/DD/YYYY`
+- Otherwise → `BOTH`
+
+**Time Complexity:** O(1) per test case  
+**Space Complexity:** O(1)
+
+Another day, another problem solved! 🚀
+
+#Python #CodeChef #CodingPractice #ProblemSolving
