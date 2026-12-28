@@ -1997,3 +1997,22 @@ The solution checks whether the first or second number in the given date is grea
 Another day, another problem solved! 🚀
 
 #Python #CodeChef #CodingPractice #ProblemSolving
+
+
+DAY-77:
+
+Solved the Find Largest Odd Substring problem using Python.
+
+Approach:
+- Traverse the given number string from right to left.
+- Check each digit to identify the last odd digit.
+- Return the substring from the beginning up to that odd digit.
+- If no odd digit exists, return -1.
+Python Concepts Used:
+- String slicing
+- For loop
+- Conditional statements
+- Integer conversion
+Time Complexity: O(n)
+
+Space Complexity: O(n) for the returned substring.
