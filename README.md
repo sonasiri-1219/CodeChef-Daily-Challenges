@@ -2016,3 +2016,29 @@ Python Concepts Used:
 Time Complexity: O(n)
 
 Space Complexity: O(n) for the returned substring.
+
+
+DAY-78:
+
+### Python String Formatting – Capitalize Words
+
+**Problem:** Convert each word in a sentence into the required capitalization format while keeping words that are already fully uppercase unchanged.
+
+**Python Concepts Used:**
+- `split()` – Splits a sentence into individual words.
+- `isupper()` – Checks whether a word contains uppercase alphabetic characters.
+- `capitalize()` – Converts the first character to uppercase and the remaining characters to lowercase.
+- `append()` – Adds elements to a list.
+- `*ans` – Unpacks the list elements while printing.
+
+**Approach:**
+1. Read the number of test cases.
+2. Split the input sentence into words.
+3. Check each word using `isupper()`.
+4. Keep uppercase words unchanged.
+5. Capitalize the remaining words.
+6. Print the resulting sentence.
+
+**Learning:** Practised Python string methods, list operations, loops, and list unpacking.
+
+#Python #CodingPractice #CodeChef #Programming
