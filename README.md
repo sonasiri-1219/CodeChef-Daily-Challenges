@@ -2042,3 +2042,25 @@ DAY-78:
 **Learning:** Practised Python string methods, list operations, loops, and list unpacking.
 
 #Python #CodingPractice #CodeChef #Programming
+
+
+DAY-79:
+
+# Search an Element in an Array | Python
+
+**Problem:** Check whether a given element `X` is present in an array `A`.
+
+**Approach:**
+- Used Python's `in` operator to search for the element.
+- If the element exists, return `"YES"`.
+- Otherwise, return `"NO"`.
+
+**Concepts Covered:**
+- Python Lists
+- Membership Operators
+- Conditional Statements
+- Time Complexity: O(N)
+
+**Language:** Python 🐍
+
+#Python #CodingPractice #ProblemSolving
