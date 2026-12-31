@@ -2064,3 +2064,24 @@ DAY-79:
 **Language:** Python 🐍
 
 #Python #CodingPractice #ProblemSolving
+
+
+DAY-80:
+
+### Find Maximum in an Array – Python 🐍
+
+**Problem:** Given an array of N integers representing mountain heights, find the height of the tallest mountain.
+
+**Approach:**
+- Read the number of test cases.
+- Take the array elements as input.
+- Use Python's built-in `max()` function to find the largest element.
+- Print the maximum value.
+
+**Time Complexity:** O(N)
+
+**Space Complexity:** O(N)
+
+**Concepts Learned:** Arrays, loops, list operations, and maximum element searching.
+
+#Python #CodeChef #ProblemSolving #100DaysOfCode
