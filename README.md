@@ -2085,3 +2085,24 @@ DAY-80:
 **Concepts Learned:** Arrays, loops, list operations, and maximum element searching.
 
 #Python #CodeChef #ProblemSolving #100DaysOfCode
+
+
+DAY-81:
+
+Title: Find the Sum of the Two Largest Distinct Elements in an Array | Python
+
+Problem Approach:
+- Read the number of test cases.
+- Take the array elements as input.
+- Use a set() to remove duplicate elements.
+- Convert the set into a list and sort it.
+- Add the two largest distinct elements and print the result.
+Python Concepts Used:
+- Lists
+- Sets
+- Sorting
+- Loops
+- Array manipulation
+Learning: Practiced removing duplicates and finding the two largest distinct elements using Python.
+
+#Python #CodeChef #CodingPractice #ProblemSolving #100DaysOfCode
