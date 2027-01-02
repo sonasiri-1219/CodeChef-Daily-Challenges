@@ -2106,3 +2106,20 @@ Python Concepts Used:
 Learning: Practiced removing duplicates and finding the two largest distinct elements using Python.
 
 #Python #CodeChef #CodingPractice #ProblemSolving #100DaysOfCode
+
+
+DAY-82:
+
+MIN To MAX – Python Solution
+
+Solved the MIN To MAX problem using Python.
+
+Approach:
+- Find the minimum element in the array using min().
+- Iterate through the array.
+- Count the elements greater than the minimum value.
+- Return the count as the minimum number of operations required.
+Time Complexity: O(N)
+Space Complexity: O(1)
+
+#Python #CodingPractice #ProblemSolving #CodeChef #100DaysOfCode
